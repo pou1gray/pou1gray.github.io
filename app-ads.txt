@@ -7982,3 +7982,8 @@ wecallmedia.com, 1004, DIRECT
 wecallmedia.com, 1106, DIRECT
 wecallmedia.com, 1107, DIRECT
 essentiads.com, 32d9f147, RESELLER
+toponad.com,16aeaeeab92738,RESELLER,1d49fe424a1a456d
+antipodesdigital.com,ad0007,RESELLER
+adplify.ai,792996,RESELLER
+toponad.com,16aeaeeab92738,DIRECT,1d49fe424a1a456d
+media.net,8CU47UKG7,RESELLER
