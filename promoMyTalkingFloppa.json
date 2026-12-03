@@ -112,6 +112,12 @@
             "coins": 2999,
             "crystals": 5,
             "experience": 2499
+        },
+        {
+            "code": "Jazmin",
+            "coins": 999,
+            "crystals": 5,
+            "experience": 0
         }
     ]
 }
