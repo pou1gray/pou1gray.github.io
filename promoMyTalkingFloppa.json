@@ -123,6 +123,11 @@
             "code": "ANASOFISMOM",
             "coins": 999,
             "crystals": 10
+        },
+        {
+            "code": "DIANACAROLINA",
+            "coins": 999,
+            "crystals": 10
         }
     ]
 }
