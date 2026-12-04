@@ -118,6 +118,11 @@
             "coins": 999,
             "crystals": 5,
             "experience": 0
+        },
+        {
+            "code": "ANASOFISMOM",
+            "coins": 999,
+            "crystals": 10
         }
     ]
 }
