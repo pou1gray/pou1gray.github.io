@@ -112,6 +112,22 @@
             "coins": 2999,
             "crystals": 5,
             "experience": 2499
+        },
+        {
+            "code": "JAZMIN",
+            "coins": 999,
+            "crystals": 5,
+            "experience": 0
+        },
+        {
+            "code": "ANASOFISMOM",
+            "coins": 999,
+            "crystals": 10
+        },
+        {
+            "code": "DIANACAROLINA",
+            "coins": 999,
+            "crystals": 10
         }
     ]
 }
